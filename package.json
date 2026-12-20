@@ -1,5 +1,5 @@
 {
-  "name": "assignment1-samrat",
+  "name": "assignment1-Zhasulan",
   "version": "1.0.0",
   "description": "REST-style JSON API for Movies built with pure Node.js (Variant 2)",
   "main": "src/server.js",
@@ -13,7 +13,7 @@
     "rest-api",
     "movies"
   ],
-  "author": "Samrat Zhasulan (SE-2537)",
+  "author": "Samrat Zhasulan",
   "license": "ISC",
   "dependencies": {}
 }
