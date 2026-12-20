@@ -1,8 +1,8 @@
-Assignment 1 — Movies REST API 
+# Assignment 1 — Movies REST API
 
 A REST-style JSON API for managing **Movies**, built strictly with Node.js built-in modules and JSON file persistence. No external runtime dependencies or frameworks are used.
 
-Student & Variant Information
+## Student & Variant Information
 
 - **Full Name:** Samrat Zhasulan
 - **Group:** SE-2537
@@ -16,12 +16,12 @@ Student & Variant Information
   - Server-managed fields (client values ignored): `id` (`crypto.randomUUID()`), `createdAt`, `updatedAt` (ISO 8601)
 - **Filter:** `?genre=<value>` (case-insensitive exact match)
 
-Requirements
+## Requirements
 
-- **Node.js** LTS v22 or newer 
+- **Node.js** LTS v22 or newer
 - **npm**
 
-How to Install and Run
+## How to Install and Run
 
 ```bash
 # Install
@@ -37,18 +37,19 @@ npm run dev
 To run on a custom port:
 
 ```powershell
-# PowerShell 
+# PowerShell
 $env:PORT=4000; npm start
 ```
 
 ```bash
-# Bash 
+# Bash
 PORT=4000 npm start
 ```
 
-Endpoints
+## Endpoints
 
 | Method | Path | Description | Status Codes | `curl` Example |
+|---|---|---|---|---|
 | `GET` | `/` | Returns student info, variant, resource, and list of endpoints | `200` | `curl http://localhost:3000/` |
 | `GET` | `/api/movies` | Lists all movies (optional case-insensitive exact filter `?genre=<value>`) | `200` | `curl "http://localhost:3000/api/movies?genre=sci-fi"` |
 | `GET` | `/api/movies/:id` | Returns a single movie by `id` | `200`, `404` | `curl http://localhost:3000/api/movies/1b9d6bcd-bbfd-4b2d-9b5d-ab8dfbbd4bed` |
@@ -59,22 +60,26 @@ Endpoints
 
 Unknown paths return `404`. Known paths with unsupported methods return `405` with an `Allow` header. Unexpected server errors return `500` with a generic error message and no stack trace.
 
-Project Structure
+## Project Structure
 
 ```text
-assignment1-Zhasulan/
+assignment1-zhasulan/
 ├── src/
-│   ├── server.js    
-│   ├── router.js    
-│   ├── handlers.js   
-│   ├── storage.js   
-│   ├── validate.js  
-│   └── utils.js     
+│   ├── server.js
+│   ├── router.js
+│   ├── handlers.js
+│   ├── storage.js
+│   ├── validate.js
+│   └── utils.js
 ├── data/
-│   └── movies.json    
+│   └── movies.json
 ├── postman/
 │   └── assignment1.postman_collection.json
 ├── package.json
 ├── .gitignore
 └── README.md
 ```
+
+## AI Usage Statement
+
+I used an AI coding assistant (Antigravity) to help understand the assignment requirements, scaffold the Node.js project and Variant 2 (Movies) code, run automated tests, generate the Postman v2.1 collection, and draft the README.

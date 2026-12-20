@@ -1,5 +1,5 @@
 {
-  "name": "assignment1-Zhasulan",
+  "name": "assignment1-zhasulan",
   "version": "1.0.0",
   "description": "REST-style JSON API for Movies built with pure Node.js (Variant 2)",
   "main": "src/server.js",
