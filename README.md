@@ -82,4 +82,4 @@ assignment1-zhasulan/
 
 ## AI Usage Statement
 
-I used an AI coding assistant (Antigravity) to help understand the assignment requirements, scaffold the Node.js project and Variant 2 (Movies) code, run automated tests, generate the Postman v2.1 collection, and draft the README.
+I used an Antigravity to help understand the assignment requirements.
