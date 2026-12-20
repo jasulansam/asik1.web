@@ -1,0 +1,19 @@
+{
+  "name": "assignment1-samrat",
+  "version": "1.0.0",
+  "description": "REST-style JSON API for Movies built with pure Node.js (Variant 2)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "http",
+    "rest-api",
+    "movies"
+  ],
+  "author": "Samrat Zhasulan (SE-2537)",
+  "license": "ISC",
+  "dependencies": {}
+}
